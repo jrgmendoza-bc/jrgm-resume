@@ -598,6 +598,7 @@ var IMG = {
 var AGRI_ART = '<svg viewBox="0 0 220 150" fill="none"><rect x="12" y="96" width="30" height="42" rx="3" fill="#95894f"/><rect x="56" y="70" width="30" height="68" rx="3" fill="#6d6d6d"/><rect x="100" y="84" width="30" height="54" rx="3" fill="#95894f"/><rect x="144" y="40" width="30" height="98" rx="3" fill="#6d6d6d"/><path d="M12 58 L60 42 L110 56 L158 20 L208 30" stroke="#95894f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="208" cy="30" r="6" fill="#95894f"/></svg>';
 
 var ME_ART = '<svg viewBox="0 0 220 150" fill="none"><rect x="20" y="14" width="180" height="122" rx="10" stroke="#95894f" stroke-width="4"/><circle cx="60" cy="52" r="16" fill="#95894f"/><rect x="88" y="40" width="88" height="8" rx="4" fill="#6d6d6d"/><rect x="88" y="58" width="60" height="8" rx="4" fill="#6d6d6d"/><rect x="38" y="88" width="144" height="8" rx="4" fill="#95894f"/><rect x="38" y="106" width="110" height="8" rx="4" fill="#6d6d6d"/></svg>';
+var ROSE_ART = '<svg viewBox="0 0 220 150" fill="none"><path d="M110 138 L110 92" stroke="#6d6d6d" stroke-width="5" stroke-linecap="round"/><path d="M110 112 Q82 104 74 84 M110 118 Q138 110 148 90" stroke="#6d6d6d" stroke-width="4" stroke-linecap="round"/><circle cx="110" cy="58" r="34" fill="#95894f"/><path d="M110 58 m-6 0 a6 6 0 1 1 12 0 a12 12 0 1 1 -24 0 a18 18 0 1 1 36 0 a24 24 0 1 1 -48 0" stroke="#1d1d1d" stroke-width="3.5" stroke-linecap="round"/></svg>';
 var GH = "https://github.com/jrgmendoza-bc/";
 var PAGES = "https://jrgmendoza-bc.github.io/";
 var PROJECTS = [
@@ -641,6 +642,11 @@ var PROJECTS = [
    desc:"A simpler take for the same couple: a deep burgundy cover and a clean one-page layout.",
    more:["Loads fast on any phone.","Opens from a cover page with an Open invitation button."],
    links:[["Live site",PAGES+"Vincent-Cyna/",1],["Code on GitHub",GH+"Vincent-Cyna"]], status:"live"},
+  {id:"roses", cat:"art", title:"Red Roses Bouquet", art:ROSE_ART,
+   tags:["Creative code","Canvas","Update 8"],
+   desc:"A hand-tied bouquet of red roses, drawn in code as a glowing particle cloud, that you can spin through 360 degrees.",
+   more:["Opening animation: the stems grow, the leaves unfurl and each bud blooms into a rose.","Real wind: stems bend from the root, heads sway in gusts and petals loosen and fall.","Drag to spin, tilt and pinch to zoom, with dewdrops, depth of field, a golden-hour to night cycle and wind sound.","Update count: 8. Every update is listed in the changelog on GitHub."],
+   links:[["Code on GitHub",GH+"Red-Roses"]], status:"soon"},
   {id:"me", cat:"sites", title:"This Portfolio & Resume", art:ME_ART,
    tags:["Personal site","HTML / CSS / JS"],
    desc:"The site you're on: a dark/light portfolio with animations and a printable one-page resume.",
@@ -657,7 +663,7 @@ var PROJECTS = [
    more:["Five methods: Jacobi, Regula-Falsi, and forward, backward and central finite differences.","Checked against the original Python results on 26 test cases."],
    links:[], status:"soon"}
 ];
-var FILTERS = [["all","All"],["sites","Business sites"],["stores","Stores"],["apps","Web apps"],["invites","Invitations"]];
+var FILTERS = [["all","All"],["sites","Business sites"],["stores","Stores"],["apps","Web apps"],["invites","Invitations"],["art","Creative code"]];
 
 var EXPERIENCE = [
   {tab:"Freelance Web Developer", sub:"Baguio City · 2024 – present", where:"Baguio City · 2024 – Present · 5 clients",
